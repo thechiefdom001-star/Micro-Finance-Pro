@@ -1,0 +1,31 @@
+{
+  "name": "micro-finance-pro",
+  "version": "1.0.0",
+  "description": "Production-ready micro finance loan management system with Google Sheets integration",
+  "main": "frontend/index.html",
+  "scripts": {
+    "start": "npx serve frontend -p 3000 -s",
+    "dev": "npx live-server frontend --port=3000 --no-browser",
+    "serve": "python -m http.server 3000 --directory frontend",
+    "build:css": "npx tailwindcss -i ./frontend/src/input.css -o ./frontend/dist/output.css --minify",
+    "watch:css": "npx tailwindcss -i ./frontend/src/input.css -o ./frontend/dist/output.css --watch"
+  },
+  "keywords": [
+    "microfinance",
+    "loan-management",
+    "google-sheets",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/micro-finance-pro"
+  }
+  ,
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.4.6"
+  }
+}
