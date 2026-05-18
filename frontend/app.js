@@ -9,8 +9,8 @@
 // ============================================
 
 let appState = {
-  demoMode: true,
-  webAppUrl: '',
+  demoMode: false,
+  webAppUrl: 'https://script.google.com/macros/s/AKfycbw0mH6O7YZoPL3c0s-2ziq6Jjrz2e8c0m8KfozonsSTJJ-usFsqjn-rPaDTOBCexkHCQQ/exec',
   apiKey: 'mfa_2024_secure_key_change_in_production',
   currency: 'KES',
   currentPage: 'dashboard',
@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function loadConfig() {
-  appState.webAppUrl = localStorage.getItem('mfa_webapp_url') || '';
+  appState.webAppUrl = localStorage.getItem('mfa_webapp_url') || 'https://script.google.com/macros/s/AKfycbw0mH6O7YZoPL3c0s-2ziq6Jjrz2e8c0m8KfozonsSTJJ-usFsqjn-rPaDTOBCexkHCQQ/exec';
   
   // End Demo Mode immediately if connected to Google Sheets (Web App URL is present)
   if (appState.webAppUrl.trim()) {
